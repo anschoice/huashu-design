@@ -66,6 +66,29 @@ npx skills add alchaincyf/huashu-design
 
 ---
 
+## 在网站中使用（静态托管）
+
+如果你想把这个仓库当成一个网站来部署，最简单的方式是把它当 **纯静态站点**：
+
+1. 选择一个入口页面（比如 `assets/deck_index.html` 或 `demos/*.html`）。
+2. 部署到任意静态托管平台（Vercel / Netlify / GitHub Pages / Cloudflare Pages）。
+3. 保持目录结构不变（`assets/`、`demos/`、`scripts/` 的相对路径会被页面引用）。
+
+本地预览：
+
+```bash
+python3 -m http.server 8080
+# 打开 http://localhost:8080/assets/deck_index.html
+```
+
+如果你是通过 agent 使用本仓库（而不是直接部署网页），仍推荐先安装 skill：
+
+```bash
+npx skills add alchaincyf/huashu-design
+```
+
+---
+
 ## Star 趋势
 
 <p align="center">
